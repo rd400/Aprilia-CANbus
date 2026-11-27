@@ -1,0 +1,159 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 256 ECU_GearSpeedRPM: 8 Vector__XXX
+ SG_ Gear : 4|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ DashSpeed : 3|12@0+ (0.1656989,0) [0|678.537] "mph" Vector__XXX
+ SG_ EngineRPM : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+
+BO_ 258 Unknown_102: 8 Vector__XXX
+
+BO_ 260 Unknown_104: 8 Vector__XXX
+
+BO_ 262 Unknown_106: 8 Vector__XXX
+
+BO_ 264 Unknown_108: 8 Vector__XXX
+
+BO_ 274 Unknown_112: 8 Vector__XXX
+
+BO_ 276 Unknown_114: 8 Vector__XXX
+
+BO_ 512 ECU_Temps: 8 Vector__XXX
+ SG_ CoolantTemp : 0|8@1+ (1.8,-40) [-40|419] "degF" Vector__XXX
+
+BO_ 521 Unknown_209: 8 Vector__XXX
+
+BO_ 544 Dash_220: 8 Vector__XXX
+
+BO_ 546 Dash_222: 8 Vector__XXX
+
+BO_ 548 Dash_224: 8 Vector__XXX
+
+BO_ 550 Dash_226: 8 Vector__XXX
+
+BO_ 552 Dash_228: 8 Vector__XXX
+
+BO_ 560 Dash_230: 8 Vector__XXX
+
+BO_ 592 Headlight: 8 Vector__XXX
+ SG_ HeadlightOK : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Counter250 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum250 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 608 Wheels_unconfirmed: 8 Vector__XXX
+
+BO_ 609 ABS_unconfirmed: 8 Vector__XXX
+
+BO_ 628 IMU_274: 8 Vector__XXX
+ SG_ IMU274_A_Raw : 0|16@1+ (1,-32768) [-32768|32767] "" Vector__XXX
+ SG_ Counter274 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum274 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 629 IMU_275: 8 Vector__XXX
+ SG_ IMU275_A_Raw : 0|16@1+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ IMU275_B_Raw : 16|16@1+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ IMU275_C_Raw : 32|16@1+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ Counter275 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum275 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 630 IMU_276: 8 Vector__XXX
+ SG_ IMU276_A_Raw : 0|16@1+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ IMU276_B_Raw : 16|16@1+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ IMU276_C_Raw : 32|16@1+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ Counter276 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum276 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 631 IMU_277: 8 Vector__XXX
+ SG_ Counter277 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum277 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 768 Switches: 8 Vector__XXX
+ SG_ TurnRight : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TurnLeft : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TurnCancel : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseDown : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseUp : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseLeft : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorDown : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorUp : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorRight : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorLeft : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1537 Throttle: 8 Vector__XXX
+ SG_ ThrottlePosition : 0|8@1+ (1,0) [0|255] "%" Vector__XXX
+
+CM_ "Aprilia RS660 (2022), 500 kbit/s. Built from the Aprilia-CANbus project notes and recorded frames. Not an Aprilia document. For listening only: do not transmit.";
+CM_ BO_ 256 "About every 20 ms.";
+CM_ BO_ 258 "About every 20 ms.";
+CM_ BO_ 260 "About every 20 ms.";
+CM_ BO_ 262 "About every 100 ms.";
+CM_ BO_ 264 "About every 10 ms.";
+CM_ BO_ 274 "About every 10 ms.";
+CM_ BO_ 276 "About every 50 ms.";
+CM_ BO_ 512 "About every 100 ms.";
+CM_ BO_ 521 "About every 10 ms.";
+CM_ BO_ 544 "About every 20 ms.";
+CM_ BO_ 546 "About every 20 ms.";
+CM_ BO_ 548 "About every 20 ms.";
+CM_ BO_ 550 "About every 20 ms.";
+CM_ BO_ 552 "About every 20 ms.";
+CM_ BO_ 560 "About every 20 ms.";
+CM_ BO_ 592 "About every 20 ms.";
+CM_ BO_ 608 "About every 10 ms.";
+CM_ BO_ 609 "About every 10 ms.";
+CM_ BO_ 628 "About every 5 ms.";
+CM_ BO_ 629 "About every 5 ms.";
+CM_ BO_ 630 "About every 5 ms.";
+CM_ BO_ 631 "About every 5 ms.";
+CM_ BO_ 768 "About every 20 ms.";
+CM_ BO_ 1537 "About every 50 ms.";
+CM_ SG_ 256 Gear "From the owner's tests. 0 is neutral. 1, 2 and 6 were seen; 3 to 5 assumed to follow.";
+CM_ SG_ 256 DashSpeed "From the owner's tests. As shown on the dash: 300 counts = 80 km/h. Speedometers usually read high, so check against GPS.";
+CM_ SG_ 256 EngineRPM "UNCERTAIN. Bytes 3 and 4. The notes say byte 3 x 240, which is 6 percent lower than byte 3 x 256 used here. An RSV4 program uses this same layout. Check at a known rpm.";
+CM_ SG_ 512 CoolantTemp "Checked. Raw minus 40 in Celsius. An RSV4 program uses the same.";
+CM_ SG_ 1537 ThrottlePosition "UNCERTAIN. Marked with a question mark in the notes. An RSV4 program reads this byte as percent.";
+CM_ SG_ 592 HeadlightOK "UNCERTAIN. Set in 32664 of 32764 recorded frames and clear in the rest. Meaning inferred.";
+CM_ SG_ 768 TurnRight "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 TurnLeft "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 TurnCancel "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CruiseDown "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CruiseUp "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CruiseLeft "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CursorDown "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CursorUp "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CursorRight "From the owner's tests. Left switch cluster.";
+CM_ SG_ 768 CursorLeft "From the owner's tests. Left switch cluster.";
+CM_ SG_ 629 IMU275_A_Raw "UNCERTAIN. Counts from the middle value 2048. Axis and scale not known yet. Near zero at rest, so probably rotation rates.";
+CM_ SG_ 629 IMU275_B_Raw "UNCERTAIN. Counts from the middle value 2048. Axis and scale not known yet. Near zero at rest, so probably rotation rates.";
+CM_ SG_ 629 IMU275_C_Raw "UNCERTAIN. Counts from the middle value 2048. Axis and scale not known yet. Near zero at rest, so probably rotation rates.";
+CM_ SG_ 630 IMU276_A_Raw "UNCERTAIN. Counts from the middle value 2048. Axis and scale not known yet. Looks like acceleration: C sits well above zero, as gravity would.";
+CM_ SG_ 630 IMU276_B_Raw "UNCERTAIN. Counts from the middle value 2048. Axis and scale not known yet. Looks like acceleration: C sits well above zero, as gravity would.";
+CM_ SG_ 630 IMU276_C_Raw "UNCERTAIN. Counts from the middle value 2048. Axis and scale not known yet. Looks like acceleration: C sits well above zero, as gravity would.";
+CM_ SG_ 628 IMU274_A_Raw "UNCERTAIN. Meaning and scale not known. Steady in the frames seen.";
+CM_ SG_ 628 Counter274 "Checked. Rolling counter, in step on all four messages.";
+CM_ SG_ 628 Checksum274 "Checked. CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 629 Counter275 "Checked. Rolling counter, in step on all four messages.";
+CM_ SG_ 629 Checksum275 "Checked. CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 630 Counter276 "Checked. Rolling counter, in step on all four messages.";
+CM_ SG_ 630 Checksum276 "Checked. CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 631 Counter277 "Checked. Rolling counter, in step on all four messages.";
+CM_ SG_ 631 Checksum277 "Checked. CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 592 Counter250 "Checked. Rolling counter.";
+CM_ SG_ 592 Checksum250 "Checked. CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 71 hex.";
+VAL_ 256 Gear 0 "Neutral" 1 "First" 2 "Second" 3 "Third" 4 "Fourth" 5 "Fifth" 6 "Sixth" ;
+VAL_ 592 HeadlightOK 0 "Off" 1 "On" ;
+VAL_ 768 TurnRight 0 "Off" 1 "On" ;
+VAL_ 768 TurnLeft 0 "Off" 1 "On" ;
+VAL_ 768 TurnCancel 0 "Off" 1 "On" ;
+VAL_ 768 CruiseDown 0 "Off" 1 "On" ;
+VAL_ 768 CruiseUp 0 "Off" 1 "On" ;
+VAL_ 768 CruiseLeft 0 "Off" 1 "On" ;
+VAL_ 768 CursorDown 0 "Off" 1 "On" ;
+VAL_ 768 CursorUp 0 "Off" 1 "On" ;
+VAL_ 768 CursorRight 0 "Off" 1 "On" ;
+VAL_ 768 CursorLeft 0 "Off" 1 "On" ;
