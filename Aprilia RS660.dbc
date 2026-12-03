@@ -1,0 +1,214 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 256 ECU_GearRPM: 8 Vector__XXX
+ SG_ Gear : 4|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ EngineRPM : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+
+BO_ 258 Levers_Stand: 8 Vector__XXX
+ SG_ SideStand : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ClutchSwitch : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearBrakeSwitch : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FrontBrakeSwitch : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 260 Mode_TC: 8 Vector__XXX
+ SG_ RidingMode : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ TractionControlActive : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 262 ECU_106: 8 Vector__XXX
+ SG_ Torque_Raw : 23|16@0- (1,0) [-32768|32767] "" Vector__XXX
+
+BO_ 264 ECU_Throttle: 8 Vector__XXX
+ SG_ ThrottleValve : 0|8@1+ (0.5813953,0) [0|148.2558] "%" Vector__XXX
+
+BO_ 274 Unknown_112: 8 Vector__XXX
+
+BO_ 276 ECU_Injection: 8 Vector__XXX
+ SG_ FuelInjection_Raw : 7|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 512 ECU_TempVolts: 8 Vector__XXX
+ SG_ CoolantTemp : 0|8@1+ (1.8,-40) [-40|419] "degF" Vector__XXX
+ SG_ BatteryVoltage : 40|8@1+ (0.1,0) [0|25.5] "V" Vector__XXX
+
+BO_ 521 ABS_VehicleSpeed: 8 Vector__XXX
+ SG_ VehicleSpeed : 0|16@1+ (0.00621371,0) [0|407.2155] "mph" Vector__XXX
+
+BO_ 544 Dash_Lamps: 8 Vector__XXX
+ SG_ HardBrakingFlag : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightTurnLamp : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTurnLamp : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighBeam : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DRL : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 546 Dash_Fuel: 8 Vector__XXX
+ SG_ FuelLevel : 4|3@1+ (1,0) [0|7] "bars" Vector__XXX
+
+BO_ 548 Dash_224: 8 Vector__XXX
+
+BO_ 550 Dash_226: 8 Vector__XXX
+
+BO_ 552 Dash_228: 8 Vector__XXX
+
+BO_ 560 Dash_230: 8 Vector__XXX
+
+BO_ 592 Headlight: 8 Vector__XXX
+ SG_ HighBeam_250 : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HornOrHighBeam : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Counter250 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum250 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 608 ABS_WheelSpeeds: 8 Vector__XXX
+ SG_ FrontWheelSpeed : 7|16@0+ (0.00621371,0) [0|407.2155] "mph" Vector__XXX
+ SG_ RearWheelSpeed : 23|16@0+ (0.00621371,0) [0|407.2155] "mph" Vector__XXX
+
+BO_ 609 ABS_BrakePressure: 8 Vector__XXX
+ SG_ FrontBrakePressure : 15|16@0+ (1,-33) [-33|65502] "" Vector__XXX
+
+BO_ 628 IMU_Lean: 8 Vector__XXX
+ SG_ LeanAngle : 0|16@1+ (0.00514,-168.4) [-168.4|168.4499] "deg" Vector__XXX
+ SG_ Counter274 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum274 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 629 IMU_Rates: 8 Vector__XXX
+ SG_ RollRate : 0|16@1+ (0.08688,-177.24) [-177.24|5516.441] "deg/s" Vector__XXX
+ SG_ PitchRate : 16|16@1+ (-0.07962,162.66) [-5055.237|162.66] "deg/s" Vector__XXX
+ SG_ YawRate : 32|16@1+ (-0.08177,168.19) [-5190.607|168.19] "deg/s" Vector__XXX
+ SG_ Counter275 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum275 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 630 IMU_Accel: 8 Vector__XXX
+ SG_ LongAccel : 0|16@1+ (0.002596197,-5.3168) [-5.3168|164.825] "g" Vector__XXX
+ SG_ LatAccel : 16|16@1+ (0.002596054,-5.316719) [-5.316719|164.8157] "g" Vector__XXX
+ SG_ VertAccel : 32|16@1+ (0.002596197,-5.3168) [-5.3168|164.825] "g" Vector__XXX
+ SG_ Counter276 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum276 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 631 IMU_277: 8 Vector__XXX
+ SG_ Counter277 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Checksum277 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 768 Switches_Left: 8 Vector__XXX
+ SG_ TurnCancel : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TurnRight : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TurnLeft : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseLeft : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseDown : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseUp : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorRight : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorDown : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorUp : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CursorLeft : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1537 Dash_601: 8 Vector__XXX
+ SG_ ThrottleGrip : 0|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ DashReadout : 39|16@0+ (0.0048543,0) [0|318.1266] "mph" Vector__XXX
+
+CM_ "Aprilia RS660, 500 kbit/s. From the owner's own rides recorded with the RS660 Logger (Nov 2026): each signal checked against the dash, video, GPS, the phone's sensors or bench tests, as its note says. Not an Aprilia document. For listening only: do not transmit.";
+CM_ BO_ 256 "About every 20 ms.";
+CM_ BO_ 258 "About every 20 ms.";
+CM_ BO_ 260 "About every 20 ms.";
+CM_ BO_ 262 "About every 100 ms.";
+CM_ BO_ 264 "About every 10 ms.";
+CM_ BO_ 274 "About every 10 ms.";
+CM_ BO_ 276 "About every 50 ms.";
+CM_ BO_ 512 "About every 100 ms.";
+CM_ BO_ 521 "About every 10 ms. Sent by the ABS unit.";
+CM_ SG_ 521 VehicleSpeed "Vehicle (reference) speed from the ABS unit, bytes 0-1 little-endian, 0.01 km/h per bit. Follows wheel speed 0x260 with r 1.00 on ride 2026-11-13 (005214Z); reads 1.7% below the front wheel and 4.4% below the rear; max 18441 vs front 18465.";
+CM_ BO_ 544 "About every 20 ms.";
+CM_ BO_ 546 "About every 20 ms.";
+CM_ BO_ 548 "About every 20 ms.";
+CM_ BO_ 550 "About every 20 ms.";
+CM_ BO_ 552 "About every 20 ms.";
+CM_ BO_ 560 "About every 20 ms.";
+CM_ BO_ 592 "About every 20 ms.";
+CM_ BO_ 608 "About every 10 ms.";
+CM_ BO_ 609 "About every 10 ms.";
+CM_ BO_ 628 "About every 5 ms.";
+CM_ BO_ 629 "About every 5 ms.";
+CM_ BO_ 630 "About every 5 ms.";
+CM_ BO_ 631 "About every 5 ms.";
+CM_ BO_ 768 "About every 20 ms.";
+CM_ BO_ 1537 "About every 50 ms.";
+CM_ SG_ 256 EngineRPM "Idle 1,611, blip peak 5,660 (2026-11-10); 2026-11-12: idle ~1450, held 3000/5000 by the dash tach read 3000-3100/4700-5100 (dash cross-check).";
+CM_ SG_ 264 ThrottleValve "0x108 b0 = ECU throttle-valve opening (not grip). FULL = 172: held flat at 172 for 3.6 s (1st, 7.4k) and 5.2 s (3rd, 6.8k) on WOT pulls 2026-11-13; engine-off full grip only 88-89. Dash 100% = 172.";
+CM_ SG_ 262 Torque_Raw "~-100 idle, positive on blips, slow recovery; B4:B5 identical.";
+CM_ SG_ 512 CoolantTemp "Cold start 2026-11-13 (ride_20261113_200958Z): raw 56 -> 104 = 16 -> 64 C over 4 min idle, smooth and monotonic, holds after engine off. All earlier warm rides read 75-107 C. Offset -40 is the usual OEM encoding; confirm one point against the dash readout if you want certainty.";
+CM_ SG_ 512 BatteryVoltage "Was mis-guessed as coolant. 12.9-13.1 V engine off, 14.0-14.2 V running (charging), 9.5 V dip while cranking (2026-11-13 cold start).";
+CM_ SG_ 1537 ThrottleGrip "Throttle grip / torque request, 0-100 %. Never goes above exactly 100; follows the throttle valve 0x108 (r 0.93) and injection 0x114 (r 0.91) on ride 2026-11-13 (005214Z); r 0.91 with the valve on the 2026-11-13 cold-start ride (200958Z).";
+CM_ SG_ 276 FuelInjection_Raw "~1,340 idle, weak correlation with 0x100; 2026-11-12: bytes0-1 BE ~1200 idle, ~850 at steady 6000 rpm in neutral, EXACTLY 0 on every closed-throttle decel from high rpm (fuel cut) -> injection quantity/pulse | 2026-11-14 cold start (idle, 18->101 C): at constant ~1455 rpm idle it falls smoothly with coolant: +30% at 20 C, +15% 30 C, +11% 50 C, +5% 70 C, 0 at >=90 C vs hot = textbook cold-start enrichment -> strong evidence for injection quantity / pulse width (hot idle ~1094 raw).";
+CM_ SG_ 258 FrontBrakeSwitch "Brake-light switch, follows every squeeze incl. off-script ones; switches on part-way into a slow squeeze (2026-11-12 brake test).";
+CM_ SG_ 258 RearBrakeSwitch "Brake-light switch, 5/6 presses seen (first light press didn't trigger it) (2026-11-12).";
+CM_ SG_ 609 FrontBrakePressure "ABS front circuit. Idle raw ~33, smooth rise on slow squeezes, peak 1753 (2026-11-12). Units TBD (maybe 0.01 bar). No rear pressure found; hard stop 2026-11-13: peak 3100 raw, 1.10 g (10.8 m/s2) from 51 mph with ABS on. Dash bar 100% = 3200.";
+CM_ SG_ 258 ClutchSwitch "Clutch lever switch, 7/7 pulls, ~0.8 s rider lag; no lever-position signal found (2026-11-12).";
+CM_ SG_ 258 SideStand "1 = side stand DOWN (dash kickstand lamp on). 2026-11-14: 8/8 stand moves + 5/5 changes matched the TFT lamp on phone video.";
+CM_ SG_ 608 FrontWheelSpeed "FRONT wheel speed (0.01 km/h/bit). Front/rear proven 2026-11-13: under braking this one drops below the rear (ABS slip 313 s); under throttle the rear (b2-3) is faster, gravel peel-out +14 km/h at 328 s. Wheel speed, 0.01 km/h/bit: phone-GPS ride 2026-11-12 fit 0.010107 km/h/bit (-1.1%), 1.4 mph rms over 10 min, CAN leads GPS 0.2 s. Bytes 2-3 = second wheel (+3.4%).";
+CM_ SG_ 608 RearWheelSpeed "REAR wheel, 0x260 b2-3 BE, 0.01 km/h/bit; reads ~3.4% above front normally; spins up to +14 km/h on the gravel peel-out (2026-11-13).";
+CM_ SG_ 1537 DashReadout "Speed SHOWN on the TFT: raw = 1/128 km/h (fit 1/128.2 vs dash digits on phone video 2026-11-12). Always 1.082 x wheel speed 0x260 -> speedo reads 8% high.";
+CM_ SG_ 628 LeanAngle "Bike IMU lean (cornering ABS/TC). Zero ~32768; r=0.86 vs phone-gyro lean (2026-11-12 ride). Scale/sign approx (~0.005 deg/bit) - truth was v*yaw/g, refine with a dash/video lean check. Reads exactly 0 (raw 32768) at standstill - the ABS/TC unit only computes lean while moving (2026-11-12 garage test) | SIGN FIXED 2026-11-13: + = LEFT in raw; scale +0.00514, offset -168.4 so + = right. Proof: ride 005214Z 156-169 s GPS bearing 163->213 deg (right turn) had raw-signed lean -22..-29; 170-174 s bearing 213->188 (left) had +26..+32.";
+CM_ SG_ 629 YawRate "0x275 bytes4-5 = yaw rate. -12.23 counts per deg/s vs the v-lean turn model on 3 rides (r 0.978), rest bias ~2057. + = turning RIGHT (raw + = left).";
+CM_ SG_ 630 LongAccel "Rocking test 2026-11-14 (standstill): accelerometer 385.2 counts per g (|a| at rest), centre 2048. Sign from an earlier ride (+ follows longitudinal accel, r 0.62).";
+CM_ SG_ 256 Gear "0x100 byte0 bits4-6: 0=neutral, 1-6. 99.9% match with RPM/speed gear; 8/8 matches with the TFT gear box on video (2026-11-12).";
+CM_ SG_ 630 LatAccel "Bike accelerometer lateral axis. Rocking test 2026-11-14 (standstill): 1 g = 385 counts -> asin(1/385) = 0.149 deg/count (linear OK to ~30 deg; was a 0.1 guess). Negative = LEFT (side stand ~1935 = -17 deg). Reads ~0 in coordinated turns - use Lean angle when moving.";
+CM_ SG_ 544 HardBrakingFlag "0x220 byte3 = 0x04 normally, 0x84 under hard braking. Switches ON at ~0.7 g decel (6.5-11 m/s2) above ~25 mph, stays on until ~5-13 mph (6 events, 3 rides, 2026-11-12/13). Behaves like an emergency-stop-signal flag, not ABS modulation itself.";
+CM_ SG_ 260 TractionControlActive "Traction-control intervention, held 0.5 s. 3/3 events 2026-11-13: gravel spin 43.5 s (rear +48 km/h), gravel peel-out 328.2 s, corner exit 134.5 s (3rd, ~62 mph, ~33 deg lean, rear 11% over front). Never on in 14 other recordings, never on rear lock under braking.";
+CM_ SG_ 260 RidingMode "0x104 b0: Commute 0x72, Dynamic 0x62, Individual 0x31 (engine-off mode cycle 2026-11-13; start = Individual per dash video). Same change in 0x230 b0 (0x47/0x36/0x23), 0x230 b1 (0x22/0x22/0x12), 0x261 b0 (0x40/0x30/0x20 = ABS-unit side, ABS level?), 0x104 b2 (0x33/0x22/0x33). Individual values may change if its settings are edited. Race modes (Challenge/Time Attack/Race Indiv.) not seen yet.";
+CM_ SG_ 544 LeftTurnLamp "Blinks with the left indicator (~0.7 s cycle); light test 2026-11-13 (ride_20261113_012625Z), confirmed on dash video.";
+CM_ SG_ 544 RightTurnLamp "Blinks with the right indicator; light test 2026-11-13 (ride_20261113_012625Z), confirmed on dash video.";
+CM_ SG_ 544 HighBeam "Blue dash lamp; also pulses on flash-to-pass. Same in 0x250 b0.4; light test 2026-11-13 (ride_20261113_012625Z), confirmed on dash video.";
+CM_ SG_ 544 DRL "0x220 byte6 bit3: daytime running lights indicator (green headlight symbol on the TFT), rider confirmed; on 53.7-55.2 s and 56.7-58.4 s in the light test 2026-11-13 (ride_20261113_012625Z).";
+CM_ SG_ 592 HornOrHighBeam "0x250 (headlight unit msg) byte4 bit0 (bit2 identical): ON for the horn (28.2-32.1 s, rider confirmed) AND with high beam / flash-to-pass. No horn-only bit found. Light test 2026-11-13. RS660 has no hazard switch.";
+CM_ SG_ 546 FuelLevel "0x222 byte0 bits4-6 = fuel gauge steps. All of 2026-11-12/13 before the fill-up: 2 (flickers 1-3 while riding = slosh), 1 at 16:49 just before filling, 6 in every recording after the 16:50 fill-up. 7 for a few seconds after key-on = initialising. Dash fuel gauge has 6 bars; full tank = 6 (rider confirmed 2026-11-13).";
+CM_ SG_ 629 RollRate "Rocking test 2026-11-14 (standstill): 11.51 counts per deg/s (r 0.996, integrated vs accelerometer tilt over -26..+21 deg), rest bias 2040, + = rolling RIGHT.";
+CM_ SG_ 629 PitchRate "0x275 bytes2-3 = pitch rate. Jack test 2026-11-14 (bike on a center jack, front then rear lifted ~33 deg and held): 12.56 counts per deg/s (front 13.05, rear 12.07; accelerometer hold angle vs gyro integral, bias solved per closed up/down cycle), rest bias ~2043. + = NOSE UP (raw + = nose down). Leaned over, yaw rate leaks onto this axis (see PitchEstimator.java).";
+CM_ SG_ 630 VertAccel "Rocking test 2026-11-14 (standstill): reads +9.8 (2433) upright at rest; 385.2 counts per g.";
+CM_ SG_ 768 TurnRight "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 TurnLeft "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 TurnCancel "Pushing the turn signal switch in to cancel. Seen 2026-11-13 in the light test.";
+CM_ SG_ 768 CruiseDown "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 CruiseUp "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 CruiseLeft "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 CursorDown "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 CursorUp "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 CursorRight "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 768 CursorLeft "Left switch cluster, from the owner's bench tests.";
+CM_ SG_ 592 HighBeam_250 "Follows the high beam, the same as HighBeam in 0x220 (light test 2026-11-13).";
+CM_ SG_ 628 Counter274 "Rolling counter, in step on all four IMU messages.";
+CM_ SG_ 628 Checksum274 "CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 629 Counter275 "Rolling counter, in step on all four IMU messages.";
+CM_ SG_ 629 Checksum275 "CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 630 Counter276 "Rolling counter, in step on all four IMU messages.";
+CM_ SG_ 630 Checksum276 "CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 631 Counter277 "Rolling counter, in step on all four IMU messages.";
+CM_ SG_ 631 Checksum277 "CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 0A hex.";
+CM_ SG_ 592 Counter250 "Rolling counter.";
+CM_ SG_ 592 Checksum250 "CRC-8 of bytes 0 to 6: poly 1D hex, start 0, final XOR 71 hex.";
+VAL_ 258 FrontBrakeSwitch 0 "Off" 1 "On" ;
+VAL_ 258 RearBrakeSwitch 0 "Off" 1 "On" ;
+VAL_ 258 ClutchSwitch 0 "Off" 1 "On" ;
+VAL_ 258 SideStand 0 "Up" 1 "Down" ;
+VAL_ 256 Gear 0 "N" ;
+VAL_ 544 HardBrakingFlag 0 "Off" 1 "On" ;
+VAL_ 260 TractionControlActive 0 "Off" 1 "On" ;
+VAL_ 260 RidingMode 49 "Individual" 98 "Dynamic" 114 "Commute" ;
+VAL_ 544 LeftTurnLamp 0 "Off" 1 "On" ;
+VAL_ 544 RightTurnLamp 0 "Off" 1 "On" ;
+VAL_ 544 HighBeam 0 "Off" 1 "On" ;
+VAL_ 544 DRL 0 "Off" 1 "On" ;
+VAL_ 592 HornOrHighBeam 0 "Off" 1 "On" ;
+VAL_ 546 FuelLevel 7 "--" ;
+VAL_ 768 TurnRight 0 "Off" 1 "On" ;
+VAL_ 768 TurnLeft 0 "Off" 1 "On" ;
+VAL_ 768 TurnCancel 0 "Off" 1 "On" ;
+VAL_ 768 CruiseDown 0 "Off" 1 "On" ;
+VAL_ 768 CruiseUp 0 "Off" 1 "On" ;
+VAL_ 768 CruiseLeft 0 "Off" 1 "On" ;
+VAL_ 768 CursorDown 0 "Off" 1 "On" ;
+VAL_ 768 CursorUp 0 "Off" 1 "On" ;
+VAL_ 768 CursorRight 0 "Off" 1 "On" ;
+VAL_ 768 CursorLeft 0 "Off" 1 "On" ;
+VAL_ 592 HighBeam_250 0 "Off" 1 "On" ;
