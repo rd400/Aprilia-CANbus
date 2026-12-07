@@ -40,6 +40,10 @@ WIP: losing traction repeatedly to fine-tune ABS and traction control signals, d
 
 Will update this file when I get improved data. Feel free to reach out of you have questions for improvements.
 
+<video width="100%" controls>
+  <source src="assets/videos/Screen_Recording_20261206_095409.mp4" type="video/mp4">
+</video>
+
 
 
 
