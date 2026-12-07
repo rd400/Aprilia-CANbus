@@ -38,11 +38,12 @@ Totals: 24 messages, ~108 signal slots (many are counter/checksum bytes). For fu
 
 WIP: losing traction repeatedly to fine-tune ABS and traction control signals, dashboard signals.
 
-Will update this file when I get improved data. Feel free to reach out of you have questions for improvements.
+Will update this file when I get improved data. Feel free to reach out of you have questions or improvements.
 
-<video width="100%" controls>
-  <source src="assets/videos/Screen_Recording_20261206_095409.mp4" type="video/mp4">
-</video>
+
+
+https://github.com/user-attachments/assets/e6967d0f-6f71-483a-ae08-a42ef7e62eeb
+
 
 
 
