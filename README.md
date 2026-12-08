@@ -8,7 +8,7 @@ Engine / ECU
 - 0x106 ECU_106 — Torque_Raw
 - 0x108 ECU_Throttle — ThrottleValve (ECU opening, full=172)
 - 0x114 ECU_Injection — FuelInjection_Raw (pulse width/quantity)
-- 0x200 ECU_TempVolts — CoolantTemp, BatteryVoltage (**AI noticed the fan isn't on CAN, but the voltage drops 0.2v when it comes on) 
+- 0x200 ECU_TempVolts — CoolantTemp, BatteryVoltage (*AI noticed the fan isn't on CAN, but the voltage drops 0.2v when it comes on) 
 - 0x601 Dash_601 — ThrottleGrip, DashReadout (dash speed)
 
 Rider inputs / switches
