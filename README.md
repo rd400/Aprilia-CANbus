@@ -1,6 +1,6 @@
 # 2023 Aprilia-RS660-CANbus
 
-Using Claude to mine CAN devices and functions for my RS660. These may not be 100%. 
+Using Claude to mine CAN devices and functions for my RS660. It's not 100% yet. 
 
 Current state: 
 Engine / ECU
